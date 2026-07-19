@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Function</title>
+</head>
+<body>
+  <input type="text" id="userInput">
+  <P id="displayArea"></P>
+  <button onclick="show()">Click Me</button>
+
+
+  <script>
+    function myName(){
+      let user = 'Bobtizzy'
+      console.log(user);
+    }
+    myName();
+
+     function show(){
+      let userData = document.getElementById("userInput").value;
+      let display = document.getElementById("displayArea");
+      display.innerHTML += `<h2>${userData}</h2>`;  
+      document.getElementById("userInput").value = '';
+     }
+  </script>
+</body>
+</html>
